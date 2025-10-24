@@ -1,0 +1,54 @@
+.newsletter {
+  background-color: #f7ecf7;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 6.25rem 0;
+  margin-top: 1.25rem;
+}
+
+.newsletter__title {
+  color: black;
+  font-size: 5.625rem;
+  font-weight: bold;
+  margin-bottom: 2.5rem;
+}
+
+.newsletter__desc {
+  color: #827676;
+  font-size: 2.5rem;
+  font-weight: 500;
+  margin-bottom: 2.5rem;
+}
+
+.newsletter__form {
+  display: grid;
+  grid-template-columns: 4fr 1fr;
+  align-items: center;
+  width: 50%;
+  transform: translateX(1.875rem);
+  input {
+    background-color: white;
+    padding: 0.9375rem 1.25rem;
+    font-size: 1.5625rem;
+    color: rgb(174, 169, 169);
+    &::placeholder {
+      color: rgb(174, 169, 169);
+    }
+  }
+}
+
+.newsletter__form-iconblock {
+  background-color: #52796f;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 8.125rem;
+  height: 3.75rem;
+}
+
+.newsletter__form-icon {
+  width: 2.5rem;
+  height: 2.5rem;
+  color: white;
+}
