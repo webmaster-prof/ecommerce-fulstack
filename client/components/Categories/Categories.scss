@@ -1,0 +1,9 @@
+.categories {
+  padding: 4.375rem 1.875rem;
+}
+
+.categories__items {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}

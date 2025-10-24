@@ -1,0 +1,44 @@
+.category {
+  position: relative;
+}
+
+.category__picture {
+  position: relative;
+  width: 100%;
+  height: 56.25rem;
+}
+
+.category__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.category__content {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  row-gap: 2.5rem;
+  h2 {
+    color: white;
+    font-size: 4.0625rem;
+    text-transform: uppercase;
+    font-weight: 600;
+  }
+  button {
+    background-color: white;
+    padding: 0.9375rem 1.25rem;
+    color: rgb(162, 155, 155);
+    font-size: 1.5625rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+}
