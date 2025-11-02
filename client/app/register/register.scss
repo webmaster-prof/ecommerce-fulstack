@@ -48,6 +48,7 @@
     font-size: 1rem;
     font-weight: 600;
     width: 14.375rem;
+    cursor: pointer;
   }
 }
 
@@ -67,6 +68,7 @@
     border: 1px solid gray;
     border-radius: 0.3125rem;
     padding: 0.9375rem 0.625rem;
+    font-size: 1.25rem;
     &::placeholder {
       font-size: 1rem;
       color: rgb(198, 189, 189);
