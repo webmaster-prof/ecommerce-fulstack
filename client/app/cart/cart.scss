@@ -1,0 +1,179 @@
+.cart {
+  padding: 4.375rem 1.875rem;
+}
+
+.cart__inner {
+  display: flex;
+  flex-direction: column;
+  position: relative;
+}
+
+.cart__title {
+  font-size: 3.75rem;
+  color: rgb(114, 111, 111);
+  font-weight: 300;
+  margin-bottom: 3.125rem;
+  text-align: center;
+}
+
+.cart__top {
+  display: flex;
+  justify-content: space-between;
+}
+
+.cart__top-button {
+  padding: 0.9375rem 1.25rem;
+  font-size: 1.25rem;
+  font-weight: 500;
+  &.top__button--white {
+    background-color: transparent;
+    color: black;
+    border: 2px solid black;
+  }
+  &.top__button--black {
+    background-color: black;
+    color: white;
+  }
+}
+
+.cart__top-details {
+  display: flex;
+  align-items: center;
+  column-gap: 1.875rem;
+  color: black;
+  font-size: 2.1875rem;
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.cart__content {
+  display: flex;
+  flex-direction: column;
+  padding: 5rem 0;
+}
+
+.cart__content-row {
+  display: grid;
+  grid-template-columns: 0.8fr 2fr 1fr 1fr;
+  align-items: center;
+  border-bottom: 1px solid rgb(174, 164, 164);
+  padding: 1.25rem 0;
+}
+
+.cart__content-row:last-child {
+  border: none;
+}
+
+.cart__content-image {
+}
+
+.cart__content-image img {
+  width: 18.75rem;
+  height: 18.75rem;
+  object-fit: cover;
+}
+
+.cart__content-info {
+  display: flex;
+  flex-direction: column;
+  row-gap: 1.5625rem;
+}
+
+.cart__content-cyrcle {
+  background-color: black;
+  border-radius: 50%;
+  width: 2.5rem;
+  height: 2.5rem;
+}
+
+.cart__content-block {
+  display: flex;
+  align-items: center;
+  column-gap: 1.25rem;
+  b {
+    font-size: 1.5625rem;
+  }
+  span {
+    font-size: 1.875rem;
+    color: rgb(155, 149, 149);
+    font-weight: 500;
+    display: block;
+  }
+}
+
+.cart__content-count {
+  display: flex;
+  flex-direction: column;
+  row-gap: 2.5rem;
+}
+
+.cart__content-countdetails {
+  display: flex;
+  align-items: center;
+  column-gap: 0.9375rem;
+  span {
+    font-size: 2.1875rem;
+    font-weight: 600;
+  }
+}
+
+.cart__content-icon {
+  font-size: 1.875rem;
+}
+
+.cart__content-number {
+  font-size: 3.125rem;
+  color: rgb(155, 149, 149);
+  font-weight: 200;
+}
+
+.cart__summary {
+  padding: 1.875rem 1.25rem;
+  border: 1px solid rgb(186, 178, 178);
+  border-radius: 0.625rem;
+  position: absolute;
+  right: 1.25rem;
+  top: 15.625rem;
+  background-color: white;
+  h2 {
+    font-size: 3.75rem;
+    color: rgb(114, 111, 111);
+    font-weight: 300;
+    margin-bottom: 3.125rem;
+    text-align: center;
+  }
+  button {
+    background-color: black;
+    color: white;
+    padding: 0.9375rem 0;
+    font-weight: 600;
+    font-size: 1.25rem;
+  }
+}
+
+.cart__summary-info {
+  display: flex;
+  flex-direction: column;
+  row-gap: 0.9375rem;
+}
+
+.cart__summary-block {
+  padding: 0.9375rem 0;
+  display: flex;
+  justify-content: space-between;
+  span {
+    font-size: 1.5625rem;
+    color: rgb(114, 111, 111);
+  }
+}
+
+.cart__summary-total {
+  padding: 0.9375rem 0;
+  display: flex;
+  justify-content: space-between;
+  span {
+    font-size: 2.5rem;
+    color: black;
+    font-weight: 600;
+  }
+}
