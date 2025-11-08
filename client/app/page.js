@@ -9,15 +9,15 @@ import Products from "@/components/Products/Products";
 export default function Home() {
   return (
     <>
-      <Header />
       <MiniHeader />
-      <main className="main">
+      <Header />
+      {/* <main className="main">
         <Hero />
         <Categories />
         <Products />
         <NewsLetter />
       </main>
-      <Footer />
+      <Footer /> */}
     </>
   );
 }
