@@ -14,8 +14,8 @@ export default function Home() {
       <main className="main">
         <Hero />
         <Categories />
-        {/* <Products />
-        <NewsLetter /> */}
+        <Products />
+        {/* <NewsLetter /> */}
       </main>
       {/* <Footer />  */}
     </>
