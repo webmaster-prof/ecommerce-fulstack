@@ -23,6 +23,10 @@ const Header = () => {
           </div>
         </div>
       </div>
+      <div className="header__serch-mobile">
+        <input type="text" placeholder="Search" />
+        <IoIosSearch className="header__serch-mobileicon" />
+      </div>
     </header>
   );
 };
