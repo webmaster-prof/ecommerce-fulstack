@@ -17,7 +17,7 @@ export default function Home() {
         <Products />
         <NewsLetter />
       </main>
-      {/* <Footer />  */}
+      <Footer />
     </>
   );
 }
