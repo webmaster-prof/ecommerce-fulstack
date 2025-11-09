@@ -11,12 +11,12 @@ export default function Home() {
     <>
       <MiniHeader />
       <Header />
-      {/* <main className="main"> */}
-      {/* <Hero /> */}
-      {/* <Categories /> */}
-      {/* <Products />
+      <main className="main">
+        <Hero />
+        {/* <Categories /> */}
+        {/* <Products />
         <NewsLetter /> */}
-      {/* </main> */}
+      </main>
       {/* <Footer />  */}
     </>
   );
