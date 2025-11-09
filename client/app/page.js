@@ -13,7 +13,7 @@ export default function Home() {
       <Header />
       <main className="main">
         <Hero />
-        {/* <Categories /> */}
+        <Categories />
         {/* <Products />
         <NewsLetter /> */}
       </main>
