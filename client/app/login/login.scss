@@ -4,10 +4,13 @@
       rgba(255, 255, 255, 0.5)
     ),
     url("https://images.pexels.com/photos/6984650/pexels-photo-6984650.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940");
-  background-repeat: no-repeat;
-  background-size: cover;
-  background-position: center;
+  background-repeat: no-repeatб no-repeat;
+  background-size: cover, cover;
+  background-position: center, center;
   height: 100%;
+  @media (max-width: 480px) {
+    background-position: center right -9.375rem;
+  }
 }
 
 .login__inner {
